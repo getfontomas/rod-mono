@@ -1,0 +1,34 @@
+familyName: Rod Mono
+fileStem: RodMono
+version: "1.000"
+designer: Fontomas
+copyright: "Copyright 2026 Fontomas (https://getfontomas.com)"
+vendorID: FTMS
+manufacturer: Fontomas
+manufacturerURL: "https://getfontomas.com"
+designerURL: "https://getfontomas.com"
+description: "Open-source modular geometric monospace typeface inspired by ancient Chinese counting rods (suanchou), built strictly from unclipped 90-degree rectangular rods with zero welded intersections, Pan-European Latin support, Unicode Counting Rod Numerals, and positional rod numerals (ss01)."
+license: "This Font Software is licensed under the SIL Open Font License, Version 1.1. Available with a FAQ at: https://openfontlicense.org"
+licenseURL: "https://openfontlicense.org/"
+sampleText: "ROD MATRIX 0123456789"
+unitsPerEm: 1000
+generator: ufo
+styleProfile: mono
+category: Mono
+monoWidth: 600
+freeCommercial: true
+extendLatin: true
+fsType: 0
+panose: [2, 11, 5, 9, 2, 2, 2, 2, 2, 4]
+metrics:
+  capHeight: 720
+  xHeight: 500
+  ascender: 820
+  descender: -200
+  typoAscender: 820
+  typoDescender: -200
+specimen:
+  hero: "Rod Mono"
+  headline: "ROD MATRIX 1257 89"
+  subhead: "Modular counting-rod monospace (SIL OFL 1.1)"
+  accent: "#C8A96A"

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="eogonek" format="2">
+	<unicode hex="0119"/>
+	<advance width="600"/>
+	<outline>
+		<contour>
+			<point x="96" y="78" type="line"/>
+			<point x="156" y="78" type="line"/>
+			<point x="156" y="422" type="line"/>
+			<point x="96" y="422" type="line"/>
+		</contour>
+		<contour>
+			<point x="174" y="440" type="line"/>
+			<point x="426" y="440" type="line"/>
+			<point x="426" y="500" type="line"/>
+			<point x="174" y="500" type="line"/>
+		</contour>
+		<contour>
+			<point x="444" y="298" type="line"/>
+			<point x="504" y="298" type="line"/>
+			<point x="504" y="422" type="line"/>
+			<point x="444" y="422" type="line"/>
+		</contour>
+		<contour>
+			<point x="174" y="220" type="line"/>
+			<point x="426" y="220" type="line"/>
+			<point x="426" y="280" type="line"/>
+			<point x="174" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="174" y="0" type="line"/>
+			<point x="504" y="0" type="line"/>
+			<point x="504" y="60" type="line"/>
+			<point x="174" y="60" type="line"/>
+		</contour>
+		<contour>
+			<point x="431" y="-18" type="line"/>
+			<point x="400" y="-75" type="line"/>
+			<point x="435" y="-94" type="line"/>
+			<point x="466" y="-37" type="line"/>
+		</contour>
+		<contour>
+			<point x="402" y="-152" type="line"/>
+			<point x="498" y="-152" type="line"/>
+			<point x="498" y="-112" type="line"/>
+			<point x="402" y="-112" type="line"/>
+		</contour>
+	</outline>
+</glyph>

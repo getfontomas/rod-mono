@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="rod.v2" format="2">
+	<unicode hex="1D361"/>
+	<advance width="600"/>
+	<outline>
+		<contour>
+			<point x="234" y="60" type="line"/>
+			<point x="282" y="60" type="line"/>
+			<point x="282" y="660" type="line"/>
+			<point x="234" y="660" type="line"/>
+		</contour>
+		<contour>
+			<point x="318" y="60" type="line"/>
+			<point x="366" y="60" type="line"/>
+			<point x="366" y="660" type="line"/>
+			<point x="318" y="660" type="line"/>
+		</contour>
+	</outline>
+</glyph>

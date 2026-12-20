@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Iogonek" format="2">
+	<unicode hex="012E"/>
+	<advance width="600"/>
+	<outline>
+		<contour>
+			<point x="120" y="656" type="line"/>
+			<point x="480" y="656" type="line"/>
+			<point x="480" y="720" type="line"/>
+			<point x="120" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="268" y="82" type="line"/>
+			<point x="332" y="82" type="line"/>
+			<point x="332" y="638" type="line"/>
+			<point x="268" y="638" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="0" type="line"/>
+			<point x="480" y="0" type="line"/>
+			<point x="480" y="64" type="line"/>
+			<point x="120" y="64" type="line"/>
+		</contour>
+		<contour>
+			<point x="397" y="-18" type="line"/>
+			<point x="366" y="-75" type="line"/>
+			<point x="401" y="-94" type="line"/>
+			<point x="432" y="-37" type="line"/>
+		</contour>
+		<contour>
+			<point x="368" y="-152" type="line"/>
+			<point x="464" y="-152" type="line"/>
+			<point x="464" y="-112" type="line"/>
+			<point x="368" y="-112" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Tcedilla" format="2">
+	<unicode hex="0162"/>
+	<advance width="600"/>
+	<outline>
+		<contour>
+			<point x="90" y="656" type="line"/>
+			<point x="510" y="656" type="line"/>
+			<point x="510" y="720" type="line"/>
+			<point x="90" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="268" y="0" type="line"/>
+			<point x="332" y="0" type="line"/>
+			<point x="332" y="638" type="line"/>
+			<point x="268" y="638" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="-66" type="line"/>
+			<point x="320" y="-66" type="line"/>
+			<point x="320" y="-18" type="line"/>
+			<point x="280" y="-18" type="line"/>
+		</contour>
+		<contour>
+			<point x="340" y="-156" type="line"/>
+			<point x="380" y="-156" type="line"/>
+			<point x="380" y="-80" type="line"/>
+			<point x="340" y="-80" type="line"/>
+		</contour>
+		<contour>
+			<point x="238" y="-176" type="line"/>
+			<point x="326" y="-176" type="line"/>
+			<point x="326" y="-136" type="line"/>
+			<point x="238" y="-136" type="line"/>
+		</contour>
+	</outline>
+</glyph>

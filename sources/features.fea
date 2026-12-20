@@ -1,0 +1,49 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@RM_DIGITS = [zero one two three four five six seven eight nine];
+@RM_VERT   = [rod.zero rod.v1 rod.v2 rod.v3 rod.v4 rod.v5 rod.v6 rod.v7 rod.v8 rod.v9];
+@RM_HORIZ  = [rod.zero.h rod.h1 rod.h2 rod.h3 rod.h4 rod.h5 rod.h6 rod.h7 rod.h8 rod.h9];
+
+# Rightmost digit -> vertical counting rod; then step leftwards up to 12 places
+lookup rm_pos_00 {
+  ignore sub @RM_DIGITS' @RM_DIGITS;
+  sub @RM_DIGITS' by @RM_VERT;
+} rm_pos_00;
+
+lookup rm_pos_01 { sub @RM_DIGITS' @RM_VERT by @RM_HORIZ; } rm_pos_01;
+lookup rm_pos_02 { sub @RM_DIGITS' @RM_HORIZ by @RM_VERT; } rm_pos_02;
+lookup rm_pos_03 { sub @RM_DIGITS' @RM_VERT by @RM_HORIZ; } rm_pos_03;
+lookup rm_pos_04 { sub @RM_DIGITS' @RM_HORIZ by @RM_VERT; } rm_pos_04;
+lookup rm_pos_05 { sub @RM_DIGITS' @RM_VERT by @RM_HORIZ; } rm_pos_05;
+lookup rm_pos_06 { sub @RM_DIGITS' @RM_HORIZ by @RM_VERT; } rm_pos_06;
+lookup rm_pos_07 { sub @RM_DIGITS' @RM_VERT by @RM_HORIZ; } rm_pos_07;
+lookup rm_pos_08 { sub @RM_DIGITS' @RM_HORIZ by @RM_VERT; } rm_pos_08;
+lookup rm_pos_09 { sub @RM_DIGITS' @RM_VERT by @RM_HORIZ; } rm_pos_09;
+lookup rm_pos_10 { sub @RM_DIGITS' @RM_HORIZ by @RM_VERT; } rm_pos_10;
+lookup rm_pos_11 { sub @RM_DIGITS' @RM_VERT by @RM_HORIZ; } rm_pos_11;
+
+feature ss01 {
+  featureNames {
+    name "Counting Rod Numerals";
+  };
+  lookup rm_pos_00;
+  lookup rm_pos_01;
+  lookup rm_pos_02;
+  lookup rm_pos_03;
+  lookup rm_pos_04;
+  lookup rm_pos_05;
+  lookup rm_pos_06;
+  lookup rm_pos_07;
+  lookup rm_pos_08;
+  lookup rm_pos_09;
+  lookup rm_pos_10;
+  lookup rm_pos_11;
+} ss01;
+
+feature ss02 {
+  featureNames {
+    name "Plain Zero";
+  };
+  sub zero by zero.plain;
+} ss02;
